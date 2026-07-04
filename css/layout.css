@@ -1,0 +1,44 @@
+@charset "utf-8";
+
+/* Body Styles */
+body {
+  width: 80%;
+  max-width: 1400px;
+  min-width: 1000px;
+  margin: 0 auto;
+}
+
+.badge {
+  display: inline-block;
+  position: relative;
+  top: -2px;
+}
+
+/*Body Header Styles */
+header img {
+  display: block;
+  width: 100%;
+}
+
+section img {
+  float: right;
+  width: 40%;
+  margin: 0 0 20px 20px;
+}
+
+nav li {
+  display: block;
+  float: left;
+  width: 20%;
+}
+
+nav > ul > li > a {
+  display: block;
+  text-align: center;
+}
+
+/*Footer Style */
+footer {
+  clear: both;
+  padding: 10px;
+}

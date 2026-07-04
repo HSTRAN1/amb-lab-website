@@ -1,0 +1,104 @@
+@charset "utf-8";
+
+/* HTML and Body Styles */
+html {
+  background-image: url(../images/img2.jpg);
+}
+
+body {
+  background: whitesmoke;
+  background: -webkit-linear-gradient(bottom, rgb(193,227,202), rgb(29,87,44));
+  background: -moz-linear-gradient(bottom, rgb(193,227,202), rgb(29,87,44)) ;
+  background: linear-gradient(135deg, rgb(193,227,202) 40%, rgb(29,87,44) 70%);
+
+  font-family: Arial, Helvetica, sans-serif;
+  color: black;
+  border-left: 10px ridge rgb(93,110,101);
+  border-right: 10px ridge rgb(93,110,101);
+  padding-left: 5px;
+}
+
+section img {
+  border: 2px solid;
+  border-radius: 25px;
+}
+
+.badge {
+  background-color: orange;
+  color: white;
+  font-weight: bold;
+}
+
+/* Heading Styles */
+h1 {
+  font-size: 2.5em;
+  color: rgb(15, 69, 29);
+}
+
+h1, h2 {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  letter-spacing: 0.1em;
+}
+
+article#service_amb h1 {
+  color: white;
+  background-color: hsl(120, 100%, 50%);
+}
+
+article#service_amb h2 {
+  color: white;
+  background-color: hsl(120, 40%, 50%);
+}
+
+/* Navigation Styles */
+nav {
+  background-color: hsl(132, 38%, 15%);
+}
+
+nav > ul {
+    margin: 0;
+    padding: 0;
+}
+
+nav > ul > li {
+  list-style-type: none;
+}
+
+nav > ul > li > a {
+  display: block;
+  padding: 10px 20px;
+  color: white;
+  text-decoration: none;
+}
+
+body > header > nav::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+nav > ul > li > a:hover {
+  background-color: rgb(35, 125, 167);
+}
+
+/* List Styles */
+section > ul {
+  list-style: none ;
+  padding-left: 0;
+}
+
+section > ul > li::before {
+  content: "✅";
+  margin-right: 10px;
+}
+
+/* Footer Styles */
+body > footer {
+  background-color: rgb(62, 214, 62);
+  color: white;
+  font-family: 'Times New Roman', Times, serif;
+  font-size: large;
+  font-weight: bold;
+  font-style: italic;
+  text-align: center;
+}
